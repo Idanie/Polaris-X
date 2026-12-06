@@ -74,4 +74,8 @@ The PX1 container format is used by POLARIS-X versions 1.0, 1.1, and 1.2. Changi
 
 ## License
 
-No license has been specified yet. Until a license is added, others do not automatically receive permission to reuse, modify, or distribute this project's source code. Add a `LICENSE` file if you want to grant those permissions.
+POLARIS-X is licensed under the **MIT License**.
+
+You are free to use, copy, modify, merge, publish, distribute, sublicense, and sell copies of this software, subject to the terms of the MIT License.
+
+See the [LICENSE](LICENSE) file for the full license text.
